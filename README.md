@@ -167,9 +167,15 @@ Follow [@vibha.in.progress](https://instagram.com/vibha.in.progress) on Instagra
 
 ---
 
-## 📄 License
+## 📄 Licence: free to use, not to resell
 
-MIT — use it, remix it, build on it.
+- ✅ Use this skill to make your own videos and content, including paid client and brand work
+- ✅ Change it for your own use
+- ❌ Don't sell it, repackage it, or build it into a product, course, template pack, plugin or app that competes with it or with Hop Studio
+
+This covers every version in this repo, including the ones published before 28 November 2026. None of them are for resale.
+
+Licence: [PolyForm Shield 1.0.0](https://polyformproject.org/licenses/shield/1.0.0), full text in [`LICENSE`](LICENSE). Want to use it inside something you sell? Message me on Instagram first: [@vibha.in.progress](https://instagram.com/vibha.in.progress)
 
 ---
 
